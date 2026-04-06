@@ -40,6 +40,7 @@ function App() {
           <h2>Document</h2>
           <p>Your questions, answered</p>
           <p>ฉันอยากหลุดพ้นจากโปรเจคจบ</p>
+          <h1>ฉันท้อ</h1>
           <ul>
             <li>
               <a href="https://vite.dev/" target="_blank">
